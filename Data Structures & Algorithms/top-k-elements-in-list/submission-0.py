@@ -6,8 +6,8 @@ class Solution:
         # loop through the array once
         for num in nums:
             if num not in counts:
-                # not seen: add key with default value 0
-                counts[num] = 0
+                # not seen: add key with default value 1
+                counts[num] = 1
             else:
                 # already seen: increase occurrence by 1
                 counts[num] += 1
